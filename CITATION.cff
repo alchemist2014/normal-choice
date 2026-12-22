@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+type: software
+title: "Normal choice at tied nearest faces"
+version: "0.1.0"
+date-released: "2026-12-22"
+message: "Please cite this software and the version or commit you used."
+authors:
+  - name: "alchemist2014"
+repository-code: "https://github.com/alchemist2014/normal-choice"
+license: "MIT"
+abstract: "A synthetic geometric example and a Python scorer for measuring how tied nearest faces affect a paired comparison of unsigned normal-angle errors."
+keywords:
+  - computational geometry
+  - mesh evaluation
+  - reproducibility
