@@ -69,3 +69,6 @@ The example is synthetic. The code does not search a mesh, certify floating-poin
 ## Credit
 
 See [contributions and AI assistance](CONTRIBUTORS.md), [software citation](CITATION.cff) and the [MIT license](LICENSE).
+
+---
+Research directed by Jamar Johnson, independent researcher. ORCID: https://orcid.org/0009-0006-2122-6991 · Research website: https://alchemist2014.github.io/ · Google Scholar: https://scholar.google.com/citations?user=DAL8p6wAAAAJ
